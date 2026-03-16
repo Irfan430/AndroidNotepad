@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Android Notepad</string>
+    <string name="search_hint">Search notes...</string>
+    <string name="delete_all">Delete All</string>
+    <string name="confirm_delete_all">Are you sure you want to delete all notes?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="pin">Pin</string>
+    <string name="unpin">Unpin</string>
+    <string name="export">Export to TXT</string>
+    <string name="import_note">Import Note</string>
+    <string name="backup">Backup</string>
+    <string name="restore">Restore</string>
+    <string name="lock">Lock with Password</string>
+</resources>
